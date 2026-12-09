@@ -115,10 +115,6 @@ Experiência recente: Segware (DevOps/SRE Specialist, 2022–atual) e Tribunal d
   <img src="https://img.shields.io/badge/Available%20for%20projects-16A34A?style=for-the-badge" alt="Available for projects" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/efcunha/efcunha/blob/main/README.md">PT-BR</a> · <strong>EN</strong>
-</p>
-
 ---
 
 ## What we do
