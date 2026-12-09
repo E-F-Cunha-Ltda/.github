@@ -42,17 +42,6 @@ Construímos e operamos plataformas de software que precisam aguentar cresciment
 | Projeto | Frente | O que é |
 | --- | --- | --- |
 | [cip](https://github.com/efcunha/cip) | Plataforma de IA | Especialista LLM multi-cloud em AWS, GCP e Azure com RAG, ferramentas read-only e especialistas de domínio |
-| [freellmapi](https://github.com/efcunha/freellmapi) | Plataforma de IA | Gateway único `/v1` sobre 34 provedores e 635 endpoints, com roteamento inteligente, failover automático e chaves cifradas |
-| [opencode-orchestration](https://github.com/efcunha/opencode-orchestration) | Plataforma de IA | Orquestração multi-LLM instalável e verificável para fluxos de engenharia |
-| [Rancher-v2.6-HA](https://github.com/efcunha/Rancher-v2.6-HA) | Kubernetes & SRE | Cluster Kubernetes com Rancher em alta disponibilidade, com foco em resiliência |
-| [Kasten-K10](https://github.com/efcunha/Kasten-K10) | Kubernetes & SRE | Backup e disaster recovery para cargas em Kubernetes |
-| [ArgoCD](https://github.com/efcunha/ArgoCD) | Kubernetes & SRE | Entrega GitOps para cluster Rancher em alta disponibilidade |
-| [Terraform-AWS-EKS](https://github.com/efcunha/Terraform-AWS-EKS) | Cloud Platform & IaC | Base de Kubernetes gerenciado na AWS, provisionada por Terraform |
-| [Terraform-Docker-ECS](https://github.com/efcunha/Terraform-Docker-ECS) | Cloud Platform & IaC | Containers em Elastic Container Service com infraestrutura versionada |
-| [pipeline-github-actions](https://github.com/efcunha/pipeline-github-actions) | Cloud Platform & IaC | Pipeline de CI/CD para Terraform em AWS e Azure |
-| [ELK-K8s](https://github.com/efcunha/ELK-K8s) | Observabilidade | Agregação e análise de logs para Traefik e Kubernetes |
-| [signoz](https://github.com/efcunha/signoz) | Observabilidade | Plataforma de APM e observabilidade open source para o stack de operação |
-| [k3d-cluster](https://github.com/efcunha/k3d-cluster) | Kubernetes & SRE | Ambiente Kubernetes local com Rancher para padronizar ambientes de desenvolvimento |
 
 ## Stack
 
