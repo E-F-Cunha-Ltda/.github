@@ -67,7 +67,7 @@ Construímos e operamos plataformas de software que precisam aguentar cresciment
 
 ## Fundador
 
-**Edson Fernandes Cunha** — DevOps/SRE e arquiteto de cloud, com mais de 30 anos em TI e mais de 15 anos em infraestrutura e automação. Fundou a E F Cunha Soft House para levar a plataformas de produto a mesma disciplina de confiabilidade que aplicou em ambientes críticos.
+**Edson Fernandes Cunha** — Entusiasta, com mais de 30 anos em TI e mais de 25 anos em infraestrutura e automação. Fundou a E F Cunha Soft House para levar a plataformas de produto a mesma disciplina de confiabilidade que aplicou em ambientes críticos.
 
 Trajetória profissional que sustenta o trabalho da casa:
 
