@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <strong>PT-BR</strong> · <a href="https://github.com/efcunha/efcunha/blob/main/README-en-US.md">EN</a>
+  <strong>PT-BR</strong> · <a href="https://github.com/E-F-Cunha-Ltda/.github/blob/main/profile/README-en-US.md">EN</a>
 </p>
 
 ---
