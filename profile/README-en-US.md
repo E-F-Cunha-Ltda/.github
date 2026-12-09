@@ -42,17 +42,6 @@ We build and operate software platforms that have to survive real growth. From a
 | Project | Track | What it is |
 | --- | --- | --- |
 | [cip](https://github.com/efcunha/cip) | AI Platform | Multi-cloud LLM specialist across AWS, GCP and Azure with RAG, read-only tools and domain specialists |
-| [freellmapi](https://github.com/efcunha/freellmapi) | AI Platform | Single `/v1` gateway over 34 providers and 635 endpoints, with smart routing, automatic failover and encrypted keys |
-| [opencode-orchestration](https://github.com/efcunha/opencode-orchestration) | AI Platform | Installable, verifiable multi-LLM orchestration for engineering workflows |
-| [Rancher-v2.6-HA](https://github.com/efcunha/Rancher-v2.6-HA) | Kubernetes & SRE | Highly available Rancher Kubernetes cluster focused on resilience |
-| [Kasten-K10](https://github.com/efcunha/Kasten-K10) | Kubernetes & SRE | Backup and disaster recovery for Kubernetes workloads |
-| [ArgoCD](https://github.com/efcunha/ArgoCD) | Kubernetes & SRE | GitOps delivery for a highly available Rancher cluster |
-| [Terraform-AWS-EKS](https://github.com/efcunha/Terraform-AWS-EKS) | Cloud Platform & IaC | Managed Kubernetes baseline on AWS, provisioned with Terraform |
-| [Terraform-Docker-ECS](https://github.com/efcunha/Terraform-Docker-ECS) | Cloud Platform & IaC | Containers on Elastic Container Service with versioned infrastructure |
-| [pipeline-github-actions](https://github.com/efcunha/pipeline-github-actions) | Cloud Platform & IaC | CI/CD pipeline for Terraform across AWS and Azure |
-| [ELK-K8s](https://github.com/efcunha/ELK-K8s) | Observability | Log aggregation and analysis for Traefik and Kubernetes |
-| [signoz](https://github.com/efcunha/signoz) | Observability | Open source APM and observability platform for the operations stack |
-| [k3d-cluster](https://github.com/efcunha/k3d-cluster) | Kubernetes & SRE | Local Rancher Kubernetes environment to standardize development setups |
 
 ## Stack
 
@@ -78,7 +67,7 @@ We build and operate software platforms that have to survive real growth. From a
 
 ## Founder
 
-**Edson Fernandes Cunha** — DevOps/SRE and cloud architect, with 30+ years in IT and 15+ years in infrastructure and automation. He founded E F Cunha Soft House to bring the same reliability discipline he applied to critical environments into product platforms.
+**Edson Fernandes Cunha** — Enthusiast, with 30+ years in IT and 25+ years in infrastructure and automation. He founded E F Cunha Soft House to bring the same reliability discipline he applied to critical environments into product platforms.
 
 Professional track record that backs the practice:
 
