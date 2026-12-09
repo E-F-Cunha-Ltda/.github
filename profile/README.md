@@ -102,5 +102,5 @@ Experiência recente: Segware (DevOps/SRE Specialist, 2022–atual) e Tribunal d
 </p>
 
 <p align="center">
-  <a href="https://github.com/efcunha/efcunha/blob/main/README-en-US.md">Read this page in English</a>
+  <a href="https://github.com/E-F-Cunha-Ltda/.github/blob/main/profile/README-en-US.md">Read this page in English</a>
 </p>
