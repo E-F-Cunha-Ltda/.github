@@ -105,6 +105,8 @@ Experiência recente: Segware (DevOps/SRE Specialist, 2022–atual) e Tribunal d
   <img src="https://raw.githubusercontent.com/efcunha/efcunha/main/assets/banner-ef-cunha-soft-house.png" alt="E F Cunha Soft House — Ideas that become product. And scale." />
 </p>
 
+---
+
 <h1 align="center">E F Cunha Soft House</h1>
 <h3 align="center">Cloud Platform · SRE · AI Platform Engineering</h3>
 
